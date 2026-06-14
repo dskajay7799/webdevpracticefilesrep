@@ -1,0 +1,42 @@
+<!DOCTYPE html> 
+<html> 
+  <link rel="stylesheet" href="style.css"/>
+    <head> 
+      <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    </head>
+    <body> 
+        <div style="margin-left:30px;">
+        <img src="https://imgs.search.brave.com/OQ5csgNXI6aCyF_Yk95D8rVFH01w47rjU_BlOir0Pp4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdC5k/ZXBvc2l0cGhvdG9z/LmNvbS8yMTAxNjEx/LzM5MjUvdi80NTAv/ZGVwb3NpdHBob3Rv/c18zOTI1ODE0My1z/dG9jay1pbGx1c3Ry/YXRpb24tYnVzaW5l/c3NtYW4tYXZhdGFy/LXByb2ZpbGUtcGlj/dHVyZS5qcGc" style="height:18%; width:20%; border-style:solid;  border-radius:10px; border-color:black;" />
+        <h1> Hi my name is Ajay</h1>
+        <h2>Fun facts about me:</h2>
+      <ul  style ="margin-left:5px;"> 
+        <li> I am 19 Years Old</li>
+        <li> Im from vizag, India</li>
+        <li> I am currently studying B.tech 3rd Year in Computer Science and Systems Engineeiring at Andhra University Visakhapatnam</li>
+      </ul>
+      <p> Please connect with me on <a href="https://www.linkedin.com/in/s-k-ajay-durvasula/" target="_blank">Linkedin here</a></p>
+    <input type="text" placeholder="Enter Email..." style="width:18%"/><br> 
+    <button style="background-color:black; color:white; font-weight:bold; height:45px;width:150px;   margin-top:14px;
+     ">Join Newsletter</button>
+
+<!--
+This div is the main container for the business card background.
+(img is inline lement by default if its in div it becomes block element so we dont give div inside our main div businesscard div)
+Inside it, we need two sections:
+1. The profile image
+2. The text content
+To place these sections side by side, we use Flexbox.
+The image and the text container are direct children of the flex container, so they become flex items and are arranged in a row by default.
+The text content is wrapped inside a separate div so that all the headings and paragraphs are treated as a single group.
+This makes it easier to position the image beside the text and keep the layout organized.
+-->
+    <div class="buisnesscard" style="margin-top:30px; ">
+            <img src="https://imgs.search.brave.com/AVDF_XFV9LrIWB-Ocw09S-BDWNaYqFYDqh5umLv7cLQ/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzLzVhL2Jk/Lzk4LzVhYmQ5ODU3/MzVhOGZkNGFkY2Iw/ZTc5NWRlNmExMDA1/LmpwZw" style="height:150px; "  alt="No profile pic"/>
+             <div style="text-align:center;"><!--inherited property-->
+                <h2>Ajay Durvasula</h2>
+                <p style="font-style:italic; font-size:15px;">Computer Science and Systems Engineering Student at Andhra University</p>
+                <h5>Vizag, India</h5>
+              </div>
+      </div>
+    </ body>
+</ html>
